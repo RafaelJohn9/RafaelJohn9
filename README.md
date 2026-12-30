@@ -1,6 +1,6 @@
 # John Kagunda
 
-**Python Backend Engineer · FastAPI, PostgreSQL, M-Pesa · Nairobi (UTC+3), open to remote roles**
+**Software Engineer · Nairobi (UTC+3), open to remote roles**
 
 📄 [CV](https://kagunda.dev/cv.pdf) · ✉️ [john@kagunda.dev](mailto:john@kagunda.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/john-kagunda-232961270/) · 📖 [Writing](https://kagunda.dev)
 
@@ -25,4 +25,4 @@ A Rust command-line tool that adds licences, `.gitignore` files and issue templa
 - **[Swarmauri SDK](https://github.com/swarmauri/swarmauri-sdk/pulls?q=is%3Apr+is%3Amerged+author%3ARafaelJohn9)**: HTTP handling, vector stores and tooling
 
 ## Toolbox
-Python · FastAPI · Django · PostgreSQL · Redis · Docker · GitHub Actions · Rust · TypeScript · Linux
+Python · FastAPI · Django · PostgreSQL · M-Pesa · Redis · Docker · GitHub Actions · Rust · TypeScript · Linux
