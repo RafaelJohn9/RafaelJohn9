@@ -2,7 +2,7 @@
 
 **Software Engineer · Nairobi (UTC+3), open to remote roles**
 
-📄 [CV](https://kagunda.dev/cv.pdf) · ✉️ [john@kagunda.dev](mailto:john@kagunda.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/john-kagunda-232961270/) · 📖 [Writing](https://kagunda.dev)
+📄 [CV](https://kagunda.dev/cv) · ✉️ [john@kagunda.dev](mailto:john@kagunda.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/john-kagunda-232961270/) · 📖 [Writing](https://kagunda.dev)
 
 I build Python backends and payment integrations, and Rust tools when I want to know how something works.
 
